@@ -1,11 +1,11 @@
 {
     "name": "EggSwap Token List",
     "logoURI": "https://1.bp.blogspot.com/-0rtI-8IH1Mc/YFBLpESwKYI/AAAAAAAACvw/Bz6MXDuj4pICD9MIyV8yaUw1jxxSLNJUgCLcBGAsYHQ/s16000/eggswap-logo-copy.png",
-    "timestamp": "2023-09-11T00:00:00+00:00",
+    "timestamp": "2023-09-15T00:00:00+00:00",
     "version": {
         "major": 2,
         "minor": 0,
-        "patch": 0
+        "patch": 1
     },
     "keywords": [
         "expswap",
@@ -116,15 +116,7 @@
             "decimals": 18,
             "logoURI": "https://1.bp.blogspot.com/-xOEYD1yKqMo/YE_fSPm4tAI/AAAAAAAACvQ/DEk5Mo0OIOk06xf4U-r9_V6OAAtGTgpLACLcBGAsYHQ/s16000/HY511.png"
         },
-        {
-            "address": "0x54451dBE4B925aa5E312E232c6Cba2EAA0d98169",
-            "chainId": 2,
-            "name": "SVIT",
-            "symbol": "SVIT",
-            "decimals": 18,
-            "logoURI": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUWledbhjXBk5ra7nfYOKLX68xQcBNH1FUEnaJr5okGrmEzMv0qNew8BVxsY05VON2Y-Zydn3BNST5Ah-fMPGuqX2v3LzrUMOjChl1BKPDCA9HD1_8siM7wUtvcFoWHvmmD3j6wnwNq349I0U6vJh0SFa5UjsvNJ9KkVxsHOqSHlGvNuJkHE5sMF3f/s426/savinglogo.png"
-        },
-    
+          
         {
             "address": "0x71c6a1ae78259f9E74cD4FaA3F96CFD06d9E1616",
             "chainId": 2,
