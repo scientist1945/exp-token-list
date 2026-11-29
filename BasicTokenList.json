@@ -1,11 +1,11 @@
 {
     "name": "EggSwap Token List",
     "logoURI": "https://1.bp.blogspot.com/-0rtI-8IH1Mc/YFBLpESwKYI/AAAAAAAACvw/Bz6MXDuj4pICD9MIyV8yaUw1jxxSLNJUgCLcBGAsYHQ/s16000/eggswap-logo-copy.png",
-    "timestamp": "2026-09-18T00:00:00+00:00",
+    "timestamp": "2026-09-19T00:00:00+00:00",
     "version": {
         "major": 2,
         "minor": 2,
-        "patch": 0
+        "patch": 1
     },
     "keywords": [
         "expswap",
@@ -187,7 +187,7 @@
                      {
       "address": "0x2fC7f34471e9b775acC7faFFbb3fb42dC95bDB96",
       "chainId": 2,
-      "name": "Bubu-Gi-Oh!",
+      "name": "Bubu-Gi-Oh",
       "symbol": "BUBUGI",
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/scientist1945/exp-token-list/main/icon/Bubu-Gi-Oh!.png"
