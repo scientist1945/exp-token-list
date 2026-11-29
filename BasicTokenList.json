@@ -1,11 +1,11 @@
 {
     "name": "EggSwap Token List",
     "logoURI": "https://1.bp.blogspot.com/-0rtI-8IH1Mc/YFBLpESwKYI/AAAAAAAACvw/Bz6MXDuj4pICD9MIyV8yaUw1jxxSLNJUgCLcBGAsYHQ/s16000/eggswap-logo-copy.png",
-    "timestamp": "2026-09-19T00:00:00+00:00",
+    "timestamp": "2026-09-20T00:00:00+00:00",
     "version": {
         "major": 2,
         "minor": 2,
-        "patch": 1
+        "patch": 2
     },
     "keywords": [
         "expswap",
@@ -74,7 +74,7 @@
             "name": "STEAK",
             "symbol": "STK",
             "decimals": 18,
-            "logoURI": "https://raw.githubusercontent.com/eggswap/exp-token-list/main/icon/steak-white-icon-512x512.png"
+            "logoURI": "https://raw.githubusercontent.com/eggswap/exp-token-list/main/icon/0x0A5B3BE530e9Ca3158b84Ab339a3403d7E44c45f.png"
         },
         {
             "address": "0x87Eb2fdF607B46F324984771FfDF2A0396139bDf",
@@ -123,7 +123,7 @@
             "name": "Expanse Cash",
             "symbol": "EXC",
             "decimals": 10,
-            "logoURI": "https://pbs.twimg.com/profile_images/1388172320238358530/RZXPh0Rj_400x400.jpg"
+            "logoURI": "https://raw.githubusercontent.com/eggswap/exp-token-list/main/icon/0x71c6a1ae78259f9E74cD4FaA3F96CFD06d9E1616.png"
         },
         {
       "address": "0xecaea0babbb715357d68337ce2e8a7a2aa53034f",
