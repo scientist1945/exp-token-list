@@ -1,11 +1,11 @@
 {
     "name": "EggSwap Token List",
     "logoURI": "https://1.bp.blogspot.com/-0rtI-8IH1Mc/YFBLpESwKYI/AAAAAAAACvw/Bz6MXDuj4pICD9MIyV8yaUw1jxxSLNJUgCLcBGAsYHQ/s16000/eggswap-logo-copy.png",
-    "timestamp": "2026-11-21T00:00:00+00:00",
+    "timestamp": "2026-11-22T00:00:00+00:00",
     "version": {
         "major": 2,
         "minor": 4,
-        "patch": 1
+        "patch": 2
     },
     "keywords": [
         "expswap",
@@ -181,7 +181,7 @@
       "name": "Guardian Expanse",
       "symbol": "GDE",
       "decimals": 18,
-      "logoURI": "https://lh3.googleusercontent.com/-bi0a-1vRBFw/awr9svkpxMI/AAAAAAABCJU/ovqSM0feOjgIGZ9MDpFxkmHxaMrOy_sVACK4BGAsYHQ/s2400/Gemini_Generated_Image_74jjtd74jjtd74jj-Photoroom.png"
+      "logoURI": "https://raw.githubusercontent.com/scientist1945/exp-token-list/main/icon/GDE.png"
     },
 
                      {
